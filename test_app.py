@@ -37,5 +37,3 @@ def test_tache_vide():
 
     assert len(taskflow.taches) == 0
 
-def test_demo_echec():
-    assert False
