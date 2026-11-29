@@ -30,3 +30,6 @@ jobs:
 
       - name: Verifier les vulnerabilites
         run: python -m pip_audit
+
+      - name: Analyser la securite du code
+        run: python -m bandit -r app.py

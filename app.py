@@ -1,5 +1,5 @@
 from flask import Flask, render_template_string, request, redirect, url_for
-
+#creation application flask
 app = Flask(__name__)
 
 # Liste des tâches
@@ -74,4 +74,4 @@ def ajouter():
 
 # Démarrer le serveur
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
